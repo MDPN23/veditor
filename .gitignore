@@ -1,24 +1,45 @@
+# Dependencies & build artifacts
 node_modules/
+build/
+.remotion/
+.whisper/
+
+# Environment & secrets
 .env
 .env.*
 !.env.example
-.whisper/
-out/
-build/
 
-# Generated & user media files
+# Local editing workspace (raw clips, transcripts, edit plans, assets, renders)
 raw/*
 !raw/.gitkeep
-public/processed.mp4
-public/.concat.mp4
-public/.auto-edited.mp4
-public/audio.wav
-public/assets/*
-!public/assets/.gitkeep
 data/*
 !data/.gitkeep
+public/*
+!public/assets/
+public/assets/*
+!public/assets/.gitkeep
+out/
 
-# Local notes & OS files
+# Prevent accidentally committing any local media files anywhere
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.wav
+*.mp3
+*.aac
+*.m4a
+
+# Local overrides, drafts, IDE & OS files
+*.local
+*.local.*
+local/
 CASE_STUDY.md
+.vscode/
+.idea/
+*.swp
+*.swo
 .DS_Store
+Thumbs.db
 *.log
