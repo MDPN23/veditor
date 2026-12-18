@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.whisper/
+out/
+build/
+
+# Generated & user media files
+raw/*
+!raw/.gitkeep
+public/processed.mp4
+public/.concat.mp4
+public/.auto-edited.mp4
+public/audio.wav
+public/assets/*
+!public/assets/.gitkeep
+data/*
+!data/.gitkeep
+
+# Local notes & OS files
+CASE_STUDY.md
+.DS_Store
+*.log
